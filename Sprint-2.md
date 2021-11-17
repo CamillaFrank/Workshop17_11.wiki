@@ -6,5 +6,7 @@ Verb/noun, CRC, klassediagram
 https://imgur.com/kqJiW4I
 
 ### CRC kort
+![](https://imgur.com/RZ1fhY6)
+https://imgur.com/RZ1fhY6
 
 ### Klassediagram
