@@ -2,6 +2,7 @@
 Verb/noun, CRC, klassediagram
 
 ### Verb/noun analyse
+![](https://imgur.com/kqJiW4I)
 
 ### CRC kort
 
