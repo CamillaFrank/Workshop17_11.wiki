@@ -3,6 +3,6 @@ Verb/noun, CRC, klassediagram
 
 ### Verb/noun analyse
 
-### eksempel på CRC kort
+### CRC kort
 
 ### Klassediagram
